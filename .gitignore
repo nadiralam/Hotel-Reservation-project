@@ -1,0 +1,5 @@
+venv/
+mlruns/
+logs/
+Hotel_Reservation_project.egg-info/
+build/
